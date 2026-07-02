@@ -52,6 +52,7 @@ const PRODUCTS = [
     ],
     tags: ["AI", "Fintech", "Consumer", "Gov-tech"],
     href: "https://find-my-lost-money-b3gvjioyx-ccokonkwojnr-hues-projects.vercel.app/",
+    linkLabel: "View live demo",
   },
   {
     name: "Surplus Recovery UK",
@@ -66,6 +67,7 @@ const PRODUCTS = [
     ],
     tags: ["AI", "Fintech", "Recovery", "Legal-tech"],
     href: "https://celebrated-praline-f32015.netlify.app/",
+    linkLabel: "View live demo",
   },
   {
     name: "CX Finance AI",
@@ -710,7 +712,7 @@ export default function Portfolio() {
               <p className="mt-6 text-neutral-400 leading-relaxed">
                 I&rsquo;m open to product engineering roles, contract work, and
                 technical co-founder conversations across AI, fintech, and
-                creative-tech. Open to UK visa sponsorship.
+                creative-tech. Open to remote work or relocation.
               </p>
             </div>
 
@@ -816,8 +818,17 @@ function SectionHeader({ number, title }) {
 }
 
 function ProductCard({ product, index }) {
-  const { name, description, outcomes, tags, category, role, href, launched } =
-    product;
+  const {
+    name,
+    description,
+    outcomes,
+    tags,
+    category,
+    role,
+    href,
+    launched,
+    linkLabel,
+  } = product;
 
   const hasLink = Boolean(href);
 
@@ -866,7 +877,7 @@ function ProductCard({ product, index }) {
         </div>
         {hasLink ? (
           <span className="eyebrow text-neutral-300 group-hover:text-teal-300 transition-colors inline-flex items-center gap-2">
-            View project
+            {linkLabel || "View project"}
             <span
               aria-hidden
               className="transition-transform duration-300 group-hover:translate-x-1"

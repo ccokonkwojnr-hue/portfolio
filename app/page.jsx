@@ -40,6 +40,21 @@ const PRODUCTS = [
     href: "https://cx-mix-translator.vercel.app",
   },
   {
+    name: "Afrobeat Studio MCP",
+    category: "Music Tech",
+    role: "Founder & Lead Engineer",
+    launched: true,
+    description:
+      "Open-source MCP server and in-browser studio that lets Claude analyse a mix and generate Afrobeats, amapiano and afro-house MIDI grooves, then scores every groove against explicit, editable genre rules.",
+    outcomes: [
+      "Ported the CX Mix Translator analysis to Node and added tempo, key and BS.1770 loudness measurement, exposed as MCP tools.",
+      "Ships a reproducible evaluation harness, 25 automated tests and CI, and documents its limits plainly: rules are an editable encoding, audio tests are synthetic.",
+    ],
+    tags: ["MCP", "TypeScript", "DSP", "Music-tech"],
+    href: "https://ccokonkwojnr-hue.github.io/afrobeat-studio-mcp/",
+    linkLabel: "Try it live",
+  },
+  {
     name: "Find My Lost Money UK",
     category: "Fintech",
     role: "Founder & Product Builder",
@@ -188,6 +203,14 @@ li{margin-bottom:3px}
 <ul>
 <li>Browser-based mix translation tool simulating 8 playback contexts with level-matched A/B and ranked action lists</li>
 <li>Fully local processing via Web Audio API — no upload, no backend, no dependencies</li>
+</ul></div>
+
+<div class="section-item">
+<h3>Afrobeat Studio MCP — Music Tech</h3>
+<p class="role">Founder &amp; Lead Engineer · Launched</p>
+<ul>
+<li>Open-source MCP server and in-browser tool that analyses mixes (tempo, key, LUFS, translation checks) and generates rule-checked Afrobeats, amapiano and afro-house MIDI grooves</li>
+<li>TypeScript, Model Context Protocol, Web Audio API; reproducible evaluation harness, 25 tests, CI</li>
 </ul></div>
 
 <div class="section-item">

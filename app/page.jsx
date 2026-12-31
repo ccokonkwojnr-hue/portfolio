@@ -31,7 +31,7 @@ const PRODUCTS = [
     role: "Founder & Lead Engineer",
     launched: true,
     description:
-      "Browser-based mix translation tool that simulates eight playback contexts — mono, phone, laptop, car, club, small speaker, low volume — and returns a ranked action list so engineers know exactly what to fix before bouncing.",
+      "Browser-based mix translation tool that simulates seven playback contexts — mono, phone, laptop, car, club, small speaker, low volume — and returns a ranked action list so engineers know exactly what to fix before bouncing.",
     outcomes: [
       "Replaced the physical device-hopping loop with level-matched A/B simulation and structured diagnostics, all running locally via Web Audio API.",
       "Ships six diagnostic categories and a top-3 action list ranked by translation impact — decisions per minute, not features per screen.",
@@ -55,6 +55,34 @@ const PRODUCTS = [
     linkLabel: "Try it live",
   },
   {
+    name: "CX Tine",
+    category: "Music Tech",
+    role: "Founder & Lead Engineer",
+    launched: false,
+    status: "Built · DAW-tested",
+    description:
+      "Tine electric-piano instrument (AU, VST3 and Standalone) modelling five classic eras — Early, Mark I, Mark II, Mark V and Piano Bass — with a sampler layer for loading and mapping your own one-shots through the same tone controls.",
+    outcomes: [
+      "Built with JUCE and C++; physical modelling blended with a sampler layer and saveable .cxtine presets.",
+      "Built on Mac (Standalone, AU and VST3) and tested in FL Studio; offline checks passed for tuning, velocity layers, zones and preset save/reload.",
+    ],
+    tags: ["JUCE", "C++", "AU / VST3", "Music-tech"],
+  },
+  {
+    name: "CX Vocal Chain",
+    category: "Music Tech",
+    role: "Founder & Lead Engineer",
+    launched: false,
+    status: "Built · Mac AU/VST3/Standalone",
+    description:
+      "All-in-one vocal chain plug-in (AU, VST3 and Standalone) built from my own production chains: reorderable modules, a parallel split, shaping and clean-up EQ, multiband and levelling compression, de-essing, resonance suppression, saturation and parallel delay/reverb, plus a reference-track Match feature.",
+    outcomes: [
+      "Ships 10 presets modelled on real chains I use — including Say My Mind, recreated from a Logic session — with drag-to-reorder modules saved with the session.",
+      "Automated DSP tests passed across all presets and 25 random chain orders; universal Mac build (Apple Silicon + Intel) produced in CI.",
+    ],
+    tags: ["JUCE", "C++", "AU / VST3", "Music-tech"],
+  },
+  {
     name: "Find My Lost Money UK",
     category: "Fintech",
     role: "Founder & Product Builder",
@@ -66,8 +94,6 @@ const PRODUCTS = [
       "Built conversion-optimised flows around trust, eligibility checking, and assisted claim support.",
     ],
     tags: ["AI", "Fintech", "Consumer", "Gov-tech"],
-    href: "https://find-my-lost-money-b3gvjioyx-ccokonkwojnr-hues-projects.vercel.app/",
-    linkLabel: "View live demo",
   },
   {
     name: "Surplus Recovery UK",
@@ -81,8 +107,6 @@ const PRODUCTS = [
       "Built a focused acquisition funnel around credibility, regulatory awareness, and inquiry conversion.",
     ],
     tags: ["AI", "Fintech", "Recovery", "Legal-tech"],
-    href: "https://celebrated-praline-f32015.netlify.app/",
-    linkLabel: "View live demo",
   },
   {
     name: "CX Finance AI",
@@ -107,10 +131,9 @@ const PRODUCTS = [
       "AI football analytics lab delivering explainable match predictions, form analysis, and tactical breakdowns — built to show how structured reasoning and transparent AI can surface patterns across Premier League and European football.",
     outcomes: [
       "Designed every prediction around explainable outputs — reasoning chains, not just numbers.",
-      "Ships weekly match analysis covering form, head-to-head records, and tactical context.",
+      "Ships daily match analysis covering form, head-to-head records, and tactical context.",
     ],
     tags: ["AI", "Sports", "Analytics", "Explainable AI"],
-    href: "https://anglescope-football-stats-lab-45443447060.europe-west2.run.app/",
   },
   {
     name: "CourtScope",
@@ -124,16 +147,15 @@ const PRODUCTS = [
       "Focused on narrative-driven output that analysts and fans can read and act on.",
     ],
     tags: ["AI", "Sports", "Analytics", "Basketball"],
-    href: "https://courtscope-basketball-stats-lab-45443447060.europe-west2.run.app/",
   },
 ];
 
 const CATEGORIES = ["All", "Music Tech", "Fintech", "Sports AI"];
 
 const PROOF_POINTS = [
-  { value: "7+", label: "Products shipped" },
+  { value: "8+", label: "Products shipped" },
   { value: "Solo", label: "Builder, end-to-end" },
-  { value: "47+", label: "Verified music credits" },
+  { value: "51", label: "Verified music credits" },
   { value: "FCA", label: "Compliance-aware design" },
 ];
 
@@ -174,11 +196,34 @@ li{margin-bottom:3px}
 </style></head><body>
 
 <h1>Christian Okonkwo</h1>
-<p class="contact">Huddersfield, UK · ${EMAIL} · github.com/ccokonkwojnr-hue</p>
+<p class="contact">Nigeria (remote, UK &amp; global) · ${EMAIL} · github.com/ccokonkwojnr-hue</p>
 <p class="contact">AI Product Builder · Full-Stack Developer · Music Technologist</p>
 
 <h2>Professional Summary</h2>
-<p>AI product builder and full-stack developer who designs, builds, and ships consumer fintech tools, AI-powered analysis products, and music-tech software end-to-end as a solo builder. Experienced across the full product lifecycle — from compliance-aware product thinking and UX design to front-end engineering, DSP, and deployment. 47 verified music production and writing credits.</p>
+<p>AI product builder, full-stack developer and music-domain expert who designs, builds, and ships consumer fintech tools, AI-powered analysis products, and music-tech software end-to-end as a solo builder. Experienced across the full product lifecycle — from compliance-aware product thinking and UX design to front-end engineering, DSP, and deployment — alongside rubric-based AI evaluation and music/video annotation for AI training programmes. 8+ products shipped; 51 verified music production and writing credits. Based in Nigeria, working remotely across UK and global time zones.</p>
+
+<h2>Experience</h2>
+
+<div class="section-item">
+<h3>Music Domain Expert [Contract] — Mercor</h3>
+<p class="role">2026 – Present · Remote</p>
+<ul>
+<li>Music-domain expert work supporting AI model training and evaluation, applying professional production and mixing expertise</li>
+</ul></div>
+
+<div class="section-item">
+<h3>Music &amp; Video Annotator — Beatpulse Labs</h3>
+<p class="role">June 2026 – Present · Remote</p>
+<ul>
+<li>Annotating music and video content to detailed rubrics for AI training datasets</li>
+</ul></div>
+
+<div class="section-item">
+<h3>AI Evaluation Specialist — Outlier AI</h3>
+<p class="role">November 2025 – January 2026 · Remote</p>
+<ul>
+<li>Completed 50+ rubric-based AI evaluation projects assessing model outputs for quality, accuracy and instruction-following</li>
+</ul></div>
 
 <h2>Technical Skills</h2>
 <p><strong>Languages &amp; Frameworks:</strong> JavaScript, TypeScript, Python, React, Next.js, Node.js, HTML/CSS, Tailwind CSS</p>
@@ -201,7 +246,7 @@ li{margin-bottom:3px}
 <h3>CX Mix Translator — Music Tech</h3>
 <p class="role">Founder &amp; Lead Engineer · Launched</p>
 <ul>
-<li>Browser-based mix translation tool simulating 8 playback contexts with level-matched A/B and ranked action lists</li>
+<li>Browser-based mix translation tool simulating 7 playback contexts with level-matched A/B and ranked action lists</li>
 <li>Fully local processing via Web Audio API — no upload, no backend, no dependencies</li>
 </ul></div>
 
@@ -211,6 +256,20 @@ li{margin-bottom:3px}
 <ul>
 <li>Open-source MCP server and in-browser tool that analyses mixes (tempo, key, LUFS, translation checks) and generates rule-checked Afrobeats, amapiano and afro-house MIDI grooves</li>
 <li>TypeScript, Model Context Protocol, Web Audio API; reproducible evaluation harness, 25 tests, CI</li>
+</ul></div>
+
+<div class="section-item">
+<h3>CX Tine — Music Tech</h3>
+<p class="role">Founder &amp; Lead Engineer · Built, tested in FL Studio</p>
+<ul>
+<li>Tine electric-piano instrument (JUCE/C++, AU/VST3/Standalone) modelling five classic eras, with a sampler layer and .cxtine presets</li>
+</ul></div>
+
+<div class="section-item">
+<h3>CX Vocal Chain — Music Tech</h3>
+<p class="role">Founder &amp; Lead Engineer · Built — Mac AU/VST3/Standalone, automated tests passed</p>
+<ul>
+<li>All-in-one vocal chain plug-in (JUCE/C++, AU/VST3/Standalone) with reorderable modules, parallel split and presets from real production chains</li>
 </ul></div>
 
 <div class="section-item">
@@ -252,10 +311,11 @@ li{margin-bottom:3px}
 </ul></div>
 
 <h2>Music &amp; Production</h2>
-<p>47 verified production and writing credits on Muso.AI across Afrobeats, Trap, and R&amp;B. Production, mixing, songwriting, and sound design under the artist name ChukieXtra.</p>
+<p>51 verified production and writing credits on Muso.AI across Afrobeats, Trap, and R&amp;B. Production, mixing, songwriting, and sound design under the artist name ChukieXtra.</p>
 
 <h2>Education</h2>
-<p>Self-directed across AI/ML, product design, audio DSP, and full-stack engineering. Continuous learning through building and shipping production software.</p>
+<p><strong>MSc Information Systems Management</strong> — University of Huddersfield, UK</p>
+<p><strong>BSc Computer Science</strong> — Kwame Nkrumah University of Science and Technology (KNUST), Ghana</p>
 
 </body></html>`;
 
@@ -486,11 +546,12 @@ export default function Portfolio() {
               — end-to-end, as a solo builder.
             </p>
             <p className="text-neutral-400 leading-relaxed">
-              Currently focused on UK financial recovery platforms, agentic
-              research workflows, explainable sports analytics, and creative
-              production tools. Every product is architected, designed, built,
-              and shipped by me — from compliance thinking to deployment.
-              Based in Huddersfield, UK.
+              Currently focused on AI evaluation and music-domain expertise,
+              UK financial recovery platforms, agentic research workflows, and
+              creative production tools. Every product is architected, designed,
+              built, and shipped by me — from compliance thinking to deployment.
+              Based in Nigeria, working remotely across UK and global time
+              zones — previously based in Huddersfield, UK.
             </p>
           </motion.div>
 
@@ -606,7 +667,7 @@ export default function Portfolio() {
                 across Afrobeats, Trap, and R&B.
               </p>
               <p className="mt-6 text-neutral-400 leading-relaxed">
-                47 verified production and writing credits on{" "}
+                51 verified production and writing credits on{" "}
                 <a
                   href="https://credits.muso.ai/profile/b50b30b3-9a27-46a6-b333-c3acf92f0bd3"
                   target="_blank"
@@ -674,7 +735,7 @@ export default function Portfolio() {
                 For recruiters and hiring managers — an ATS-friendly overview
                 of my experience across AI product building, fintech, music
                 technology, full-stack software delivery, and creative work.
-                Opens as a clean, printable page you can save as PDF.
+                Downloads as a clean, printable page you can save as PDF.
               </p>
               <div className="mt-8">
                 <button
@@ -699,9 +760,10 @@ export default function Portfolio() {
               {[
                 "AI product execution — from zero to shipped, across multiple domains",
                 "Full-stack delivery — React, Next.js, Node, Python, cloud infra",
+                "AI evaluation & music-domain expertise — rubric-based evaluation, annotation, expert review",
                 "Consumer fintech — regulatory awareness, FCA-adjacent product thinking",
                 "Music technology — DSP, real-time audio, creative tooling",
-                "47 verified production credits across Afrobeats, Trap, and R&B",
+                "51 verified production credits across Afrobeats, Trap, and R&B",
               ].map((item, i) => (
                 <div
                   key={i}
@@ -733,9 +795,18 @@ export default function Portfolio() {
                 who ships end-to-end?
               </h2>
               <p className="mt-6 text-neutral-400 leading-relaxed">
-                I&rsquo;m open to product engineering roles, contract work, and
-                technical co-founder conversations across AI, fintech, and
-                creative-tech. Open to remote work or relocation.
+                I&rsquo;m open to AI evaluation and music-domain expert roles,
+                product engineering roles, contract work, and technical
+                co-founder conversations across AI, fintech, and creative-tech.
+                Based in Nigeria, working remotely across UK and global time
+                zones. Prefer email? Reach me at{" "}
+                <a
+                  href={`mailto:${EMAIL}`}
+                  className="text-teal-300 link-underline"
+                >
+                  {EMAIL}
+                </a>
+                .
               </p>
             </div>
 
@@ -799,7 +870,7 @@ export default function Portfolio() {
           <div>
             <div className="font-display text-2xl">Christian Okonkwo</div>
             <div className="mt-1 text-sm text-neutral-500">
-              Huddersfield, UK &nbsp;·&nbsp;{" "}
+              Nigeria · Remote (UK &amp; global) &nbsp;·&nbsp;{" "}
               <a
                 href={`mailto:${EMAIL}`}
                 className="link-underline hover:text-teal-300"
@@ -818,7 +889,7 @@ export default function Portfolio() {
             </div>
           </div>
           <div className="eyebrow text-neutral-500 max-w-xs md:text-right">
-            Built with Next.js, Tailwind, and Framer Motion.
+            AI products · Music technology · Fintech
           </div>
         </div>
       </footer>
@@ -850,6 +921,7 @@ function ProductCard({ product, index }) {
     role,
     href,
     launched,
+    status,
     linkLabel,
   } = product;
 
@@ -868,7 +940,12 @@ function ProductCard({ product, index }) {
           <span className="font-mono text-[10px] text-teal-300/80 border hairline px-2 py-1 rounded-full uppercase tracking-wider">
             {category}
           </span>
-          {launched && (
+          {status ? (
+            <span className="inline-flex items-center gap-1.5 font-mono text-[10px] text-amber-300 border border-amber-300/20 bg-amber-300/5 px-2 py-1 rounded-full uppercase tracking-wider">
+              <span className="w-1 h-1 rounded-full bg-amber-300" />
+              {status}
+            </span>
+          ) : launched && (
             <span className="inline-flex items-center gap-1.5 font-mono text-[10px] text-teal-300 border border-teal-300/20 bg-teal-300/5 px-2 py-1 rounded-full uppercase tracking-wider">
               <span className="w-1 h-1 rounded-full bg-teal-300" />
               Launched
@@ -910,7 +987,7 @@ function ProductCard({ product, index }) {
           </span>
         ) : (
           <span className="eyebrow text-neutral-500 inline-flex items-center gap-2">
-            Coming Soon
+            Case study on request
           </span>
         )}
       </div>

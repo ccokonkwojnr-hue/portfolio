@@ -1,26 +1,13 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-/*
- * HOW TO USE THIS FILE
- * --------------------
- * 1. Put this file at:  app/layout.tsx  (replace existing if you have one)
- * 2. Put og-image.png at:  public/og-image.png
- * 3. Change YOUR_DOMAIN below to your real Vercel URL
- *    e.g. "https://christian-okonkwo.vercel.app"
- * 4. Deploy — that's it
- *
- * This controls what people see when they share your link on
- * LinkedIn, WhatsApp, Slack, Twitter, Discord, or iMessage.
- */
-
-const SITE_URL = "https://YOUR_DOMAIN.vercel.app"; // ← Change this
+const SITE_URL = "https://christianokonkwojnr.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Christian Okonkwo — AI Product Builder & Developer",
   description:
-    "Solo builder shipping fintech recovery tools, AI analysis products, and music-tech software end-to-end. 7+ products launched. 47+ verified music credits. Huddersfield, UK.",
+    "AI product builder and music-domain expert shipping fintech recovery tools, AI analysis products, and music-tech software end-to-end. 8+ products launched. 51 verified music credits. Based in Nigeria, working remotely with UK and global teams.",
 
   openGraph: {
     type: "website",
@@ -44,7 +31,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Christian Okonkwo — AI Product Builder & Developer",
     description:
-      "Shipping fintech, AI, and music-tech products end-to-end. 7+ products launched.",
+      "Shipping fintech, AI, and music-tech products end-to-end. 8+ products launched. 51 verified music credits.",
     images: ["/og-image.png"],
   },
 

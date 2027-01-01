@@ -72,15 +72,17 @@ const PRODUCTS = [
     name: "CX Vocal Chain",
     category: "Music Tech",
     role: "Founder & Lead Engineer",
-    launched: false,
-    status: "Built · Mac AU/VST3/Standalone",
+    launched: true,
+    status: "Free download · Mac + Windows",
     description:
       "All-in-one vocal chain plug-in (AU, VST3 and Standalone) built from my own production chains: reorderable modules, a parallel split, shaping and clean-up EQ, multiband and levelling compression, de-essing, resonance suppression, saturation and parallel delay/reverb, plus a reference-track Match feature.",
     outcomes: [
       "Ships 10 presets modelled on real chains I use — including Say My Mind, recreated from a Logic session — with drag-to-reorder modules saved with the session.",
-      "Automated DSP tests passed across all presets and 25 random chain orders; universal Mac build (Apple Silicon + Intel) produced in CI.",
+      "Validated with pluginval at strictness 10 (Mac AU + VST3) and automated DSP tests across all presets and 25 random chain orders; universal Mac build (Apple Silicon + Intel) plus Windows VST3, free on Gumroad.",
     ],
     tags: ["JUCE", "C++", "AU / VST3", "Music-tech"],
+    href: "https://cosmochrismedia.gumroad.com/l/cxvocalchain",
+    linkLabel: "Download free",
   },
   {
     name: "Find My Lost Money UK",
